@@ -1,0 +1,18 @@
+body { background: #f4f7fb; }
+.card { border-radius: 12px; }
+.img-preview { max-width: 150px; max-height: 150px; object-fit: cover; border-radius: 8px; display: none; }
+.avatar { width:100px; height:100px; object-fit:cover; border-radius:50%; }
+footer.small { font-size:0.85rem; color:#6c757d; }
+.navbar-brand {
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+}
+
+.navbar .nav-link {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+    color: #ffe066 !important;
+}
